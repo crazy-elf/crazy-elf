@@ -4,9 +4,11 @@ Engineer at the intersection of **API integrations, automation and people** — 
 
 Currently working as a full stack engineer (PHP · JavaScript · Moodle). Looking toward **Solutions Engineering** and **AI automation** roles.
 
-### Featured project
+### Featured projects
 
 **[support-automation](https://github.com/crazy-elf/support-automation)** — browser userscripts and Claude AI-agent skills I built on my own initiative for an integration support team: supplier context inside Jira tickets (Grafana, Tableau, similar tickets, FAQ, LLM draft), ticket quality pre-assessment, and classification of unknown supplier errors with auto-generated regexes.
+
+**[moodle-payment-reconciliation-n8n](https://github.com/crazy-elf/moodle-payment-reconciliation-n8n)** — n8n prototype that reconciles Moodle and payment-provider records by payment_id, flags discrepancies and explicitly reports when a check could not be completed. Includes unit tests and an offline simulator.
 
 ### Experience highlights
 
