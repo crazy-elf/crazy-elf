@@ -21,7 +21,7 @@ Currently working as a full stack engineer (PHP · JavaScript · Moodle). Lookin
 
 - **Languages:** JavaScript, PHP, SQL
 - **APIs & data:** REST, JSON, XML, Jira REST API, PromQL
-- **Tools:** Git, Linux, Postman, Grafana, Kibana, Tableau, Jira, Confluence, Tampermonkey
+- **Tools:** Git, Linux, Postman, Grafana, Kibana, Tableau, Jira, Confluence, Tampermonkey, n8n
 - **AI:** Claude agent skills, LLM-assisted workflows with human-in-the-loop
 
 ### Elsewhere
